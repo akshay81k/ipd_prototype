@@ -1,0 +1,476 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --ks-green: #16a34a;
+  --ks-green-light: #dcfce7;
+  --ks-green-dark: #14532d;
+  --ks-text: #1f2937;
+  --ks-muted: #6b7280;
+  --ks-border: #e5e7eb;
+  --ks-bg: #f9fafb;
+  --ks-white: #ffffff;
+  --ks-danger: #dc2626;
+  --ks-warning: #d97706;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--ks-bg);
+  color: var(--ks-text);
+  margin: 0;
+}
+
+/* ─── Navbar ─────────────────────────────────────── */
+.ks-navbar {
+  background: var(--ks-white);
+  border-bottom: 2px solid var(--ks-green);
+  padding: 0 2rem;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+
+.ks-logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ks-green);
+  letter-spacing: -0.5px;
+}
+
+.ks-logo span {
+  color: var(--ks-text);
+}
+
+.ks-role-badge {
+  background: var(--ks-green-light);
+  color: var(--ks-green-dark);
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.ks-logout-btn {
+  background: none;
+  border: 1px solid var(--ks-border);
+  color: var(--ks-muted);
+  border-radius: 6px;
+  padding: 0.3rem 0.75rem;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.ks-logout-btn:hover {
+  border-color: var(--ks-danger);
+  color: var(--ks-danger);
+}
+
+.main-content {
+  padding: 2rem;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* ─── Login Page ─────────────────────────────────── */
+.login-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+}
+
+.login-card {
+  background: var(--ks-white);
+  border-radius: 12px;
+  padding: 2.5rem;
+  width: 400px;
+  box-shadow: 0 4px 24px rgba(22,163,74,0.10);
+  border: 1px solid var(--ks-border);
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.login-logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--ks-green);
+}
+
+.login-subtitle {
+  color: var(--ks-muted);
+  font-size: 0.85rem;
+  margin-top: 0.25rem;
+}
+
+.login-hint {
+  background: var(--ks-green-light);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  font-size: 0.78rem;
+  color: var(--ks-green-dark);
+  margin-bottom: 1.25rem;
+  line-height: 1.6;
+}
+
+/* ─── Stat Cards ─────────────────────────────────── */
+.stat-card {
+  background: var(--ks-white);
+  border: 1px solid var(--ks-border);
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.stat-card .stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--ks-green);
+}
+
+.stat-card .stat-label {
+  font-size: 0.8rem;
+  color: var(--ks-muted);
+  font-weight: 500;
+}
+
+/* ─── Section Cards ──────────────────────────────── */
+.ks-card {
+  background: var(--ks-white);
+  border: 1px solid var(--ks-border);
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.ks-card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ks-text);
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--ks-border);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ks-card-title .icon {
+  color: var(--ks-green);
+}
+
+/* ─── Page Heading ───────────────────────────────── */
+.page-heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--ks-text);
+  margin-bottom: 0.25rem;
+}
+
+.page-sub {
+  color: var(--ks-muted);
+  font-size: 0.875rem;
+  margin-bottom: 1.5rem;
+}
+
+/* ─── Stepper ────────────────────────────────────── */
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  position: relative;
+}
+
+.step-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border: 2px solid var(--ks-border);
+  background: var(--ks-white);
+  color: var(--ks-muted);
+  z-index: 1;
+}
+
+.step.active .step-circle {
+  border-color: var(--ks-green);
+  background: var(--ks-green);
+  color: white;
+}
+
+.step.done .step-circle {
+  border-color: var(--ks-green);
+  background: var(--ks-green-light);
+  color: var(--ks-green-dark);
+}
+
+.step-label {
+  font-size: 0.7rem;
+  color: var(--ks-muted);
+  margin-top: 0.4rem;
+  text-align: center;
+}
+
+.step.active .step-label,
+.step.done .step-label {
+  color: var(--ks-green-dark);
+  font-weight: 600;
+}
+
+.step-line {
+  flex: 1;
+  height: 2px;
+  background: var(--ks-border);
+  margin-top: -18px;
+}
+
+.step-line.done {
+  background: var(--ks-green);
+}
+
+/* ─── Table ──────────────────────────────────────── */
+.ks-table th {
+  background: var(--ks-bg);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ks-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid var(--ks-border);
+}
+
+.ks-table td {
+  font-size: 0.85rem;
+  vertical-align: middle;
+  border-color: var(--ks-border);
+}
+
+.ks-table tr:hover td {
+  background: #f0fdf4;
+}
+
+/* ─── Buttons ────────────────────────────────────── */
+.btn-ks-primary {
+  background: var(--ks-green);
+  color: white;
+  border: none;
+  border-radius: 7px;
+  padding: 0.5rem 1.25rem;
+  font-weight: 600;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.btn-ks-primary:hover { background: #15803d; }
+
+.btn-ks-danger {
+  background: #fee2e2;
+  color: var(--ks-danger);
+  border: 1px solid #fca5a5;
+  border-radius: 7px;
+  padding: 0.5rem 1.25rem;
+  font-weight: 600;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+.btn-ks-danger:hover { background: #fecaca; }
+
+/* ─── Toast ──────────────────────────────────────── */
+.ks-toast {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  background: var(--ks-text);
+  color: white;
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  max-width: 420px;
+  font-size: 0.85rem;
+  z-index: 9999;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+  animation: slideIn 0.3s ease;
+}
+
+.ks-toast.success { border-left: 4px solid var(--ks-green); }
+.ks-toast.danger  { border-left: 4px solid var(--ks-danger); }
+
+@keyframes slideIn {
+  from { transform: translateY(20px); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+
+/* ─── ESG Certificate ────────────────────────────── */
+.esg-cert {
+  border: 2px solid var(--ks-green);
+  border-radius: 12px;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #f0fdf4, #fff);
+}
+
+.esg-cert-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--ks-green-dark);
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.esg-cert-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.82rem;
+  padding: 0.3rem 0;
+  border-bottom: 1px dashed var(--ks-border);
+}
+
+.esg-cert-row .label { color: var(--ks-muted); font-weight: 500; }
+.esg-cert-row .value { font-weight: 600; color: var(--ks-text); }
+
+.qr-placeholder {
+  width: 80px;
+  height: 80px;
+  background: var(--ks-bg);
+  border: 1px solid var(--ks-border);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.6rem;
+  text-align: center;
+  color: var(--ks-muted);
+}
+
+/* ─── NDVI Panel ─────────────────────────────────── */
+.ndvi-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  background: var(--ks-bg);
+  border: 1px solid var(--ks-border);
+  min-width: 120px;
+}
+
+.ndvi-stat .val { font-size: 1.4rem; font-weight: 700; color: var(--ks-text); }
+.ndvi-stat .lbl { font-size: 0.72rem; color: var(--ks-muted); margin-top: 0.2rem; }
+.ndvi-stat .val.green { color: var(--ks-green); }
+
+/* ─── Monitoring location badges ─────────────────── */
+.loc-badge {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.loc-badge.healthy  { background: #dcfce7; color: #14532d; }
+.loc-badge.moderate { background: #fef9c3; color: #713f12; }
+.loc-badge.recovering { background: #fce7f3; color: #831843; }
+
+/* ─── Leaflet map ────────────────────────────────── */
+.map-container {
+  height: 280px;
+  border-radius: 8px;
+  border: 1px solid var(--ks-border);
+  overflow: hidden;
+}
+
+/* ─── Form helpers ───────────────────────────────── */
+.form-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ks-text);
+  margin-bottom: 0.3rem;
+}
+
+.form-control, .form-select {
+  font-size: 0.875rem;
+  border-color: var(--ks-border);
+  border-radius: 7px;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--ks-green);
+  box-shadow: 0 0 0 3px rgba(22,163,74,0.12);
+}
+
+/* ─── Hash display ───────────────────────────────── */
+.hash-box {
+  background: #1f2937;
+  color: #4ade80;
+  font-family: monospace;
+  font-size: 0.72rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  word-break: break-all;
+  margin-top: 0.25rem;
+}
+
+/* ─── Marketplace card ───────────────────────────── */
+.marketplace-listing {
+  background: var(--ks-white);
+  border: 1px solid var(--ks-border);
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.ecosystem-tag {
+  display: inline-block;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  background: var(--ks-green-light);
+  color: var(--ks-green-dark);
+}
+
+/* ─── Photo preview ──────────────────────────────── */
+.photo-preview {
+  width: 100%;
+  max-height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid var(--ks-border);
+  margin-top: 0.5rem;
+}
+
+/* ─── Success banner ─────────────────────────────── */
+.success-banner {
+  background: var(--ks-green-light);
+  border: 1px solid #86efac;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  font-size: 0.85rem;
+  color: var(--ks-green-dark);
+}
